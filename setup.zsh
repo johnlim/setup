@@ -36,8 +36,8 @@ brew bundle --file="$BREWFILE" || echo "Warning: some Brewfile entries failed, s
 
 # Set up dotfiles (vim plugins and symlinks), first time only
 if $NEW_CLONE; then
-  chmod +x "$DOTFILES_LOCAL/setup.sh"
-  "$DOTFILES_LOCAL/setup.sh"
+  chmod +x "$DOTFILES_LOCAL/setup.zsh"
+  "$DOTFILES_LOCAL/setup.zsh"
 fi
 
 # Configure git
